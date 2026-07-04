@@ -44,7 +44,9 @@ Full write-up in Markdown here. Headings, tables, lists, and images all work:
 ```
 
 Save the file — that's it. The site auto-discovers every `.md` file in that folder:
-it appears as a card in the Projects section, gets its own page at `/projects/tesla-dcf`
+it appears as a card under its category's subsection in Projects (categories like
+"Financial Model", "Quantitative Model", "Python" become subsections automatically —
+a new category name creates a new subsection), gets its own page at `/projects/tesla-dcf`
 (with its chart rendered from the `chart:` data), and is added to `sitemap.xml` on the
 next build. The filename becomes the URL slug. The `chart:` block is optional — leave it
 out and the page simply shows the write-up.
