@@ -66,26 +66,29 @@ npm run preview # serve the production build locally
 
 ## One-time GitHub Pages setup
 
-1. **Create the repo.** GitHub account: **Quant-Krishna**. For the clean URL
-   `https://quant-krishna.github.io`, the repo must be named exactly
-   **`Quant-Krishna.github.io`** (a *user site*). Vite's `base` is already `'/'` for
-   this case.
-   - *Alternative — project repo* (URL `https://quant-krishna.github.io/<repo>/`): edit
-     `vite.config.js` and switch to the commented `base: '/<repo-name>/'` line.
+1. **Rename the GitHub account** (one time): GitHub → Settings → Account →
+   Change username → **`krishna-kumar-mahato`**. A Pages user-site URL always equals
+   the username, so this is what makes the address your name.
 
-2. **Site URL** (used for sitemap, robots.txt, and social previews) is already set to
-   `https://quant-krishna.github.io` in `package.json` (`homepage`) and in the Open
-   Graph / Twitter meta tags in `index.html`. If the username ever changes, update it
-   in those two files.
+2. **Create the repo.** For the clean URL `https://krishna-kumar-mahato.github.io`,
+   the repo must be named exactly **`krishna-kumar-mahato.github.io`** (a *user site*).
+   Vite's `base` is already `'/'` for this case.
+   - *Alternative — project repo* (URL `https://krishna-kumar-mahato.github.io/<repo>/`):
+     edit `vite.config.js` and switch to the commented `base: '/<repo-name>/'` line.
 
-3. **Push the code** (the local repo and first commit already exist):
+3. **Site URL** (used for sitemap, robots.txt, and social previews) is already set to
+   `https://krishna-kumar-mahato.github.io` in `package.json` (`homepage`) and in the
+   Open Graph / Twitter meta tags in `index.html`. If the username ever changes, update
+   it in those two files.
+
+4. **Push the code** (the local repo and first commit already exist):
 
    ```bash
-   git remote add origin https://github.com/Quant-Krishna/Quant-Krishna.github.io.git
+   git remote add origin https://github.com/krishna-kumar-mahato/krishna-kumar-mahato.github.io.git
    git push -u origin main
    ```
 
-4. **Flip one setting:** on GitHub, open the repo → **Settings → Pages → Build and
+5. **Flip one setting:** on GitHub, open the repo → **Settings → Pages → Build and
    deployment → Source → select "GitHub Actions"**.
 
 That's the whole setup. The included workflow
@@ -117,7 +120,7 @@ and listed in `sitemap.xml`.
 ## Google Search Console (get the site on Google)
 
 1. Go to [search.google.com/search-console](https://search.google.com/search-console)
-   and add a **URL prefix** property: `https://quant-krishna.github.io/`.
+   and add a **URL prefix** property: `https://krishna-kumar-mahato.github.io/`.
 2. Verify ownership — easiest is the **HTML tag** method: copy the `<meta name="google-site-verification" ...>`
    tag it gives you into the `<head>` of `index.html`, push, then click Verify.
 3. In the left menu open **Sitemaps**, enter `sitemap.xml`, and submit.

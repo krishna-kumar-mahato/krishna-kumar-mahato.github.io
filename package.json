@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://quant-krishna.github.io",
+  "homepage": "https://krishna-kumar-mahato.github.io",
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/postbuild.mjs",
