@@ -2,8 +2,8 @@ import { useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
-import { getProject, profile } from '../lib/content.js'
-import { categoryColor, formatMonth } from '../components/ProjectsGraph.jsx'
+import { categoryColor, formatMonth, getProject, profile } from '../lib/content.js'
+import ProjectChart from '../components/ProjectChart.jsx'
 import NotFound from './NotFound.jsx'
 
 export default function ProjectPage() {
@@ -37,7 +37,6 @@ export default function ProjectPage() {
             {project.category}
           </span>
           <span className="text-slate-400">{formatMonth(project.date)}</span>
-          <span className="text-slate-400">Score {project.metric}/100</span>
         </div>
         <h1 className="mt-4 font-display text-4xl font-bold tracking-tight">
           {project.title}
@@ -56,6 +55,8 @@ export default function ProjectPage() {
           </div>
         )}
       </header>
+
+      <ProjectChart chart={project.chart} />
 
       <article className="prose prose-slate mt-8 max-w-none dark:prose-invert prose-headings:font-display prose-a:text-gold-600 dark:prose-a:text-gold-400 prose-img:rounded-xl">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{project.content}</ReactMarkdown>

@@ -25,11 +25,17 @@ Create one Markdown file in `content/projects/`, e.g. `content/projects/tesla-dc
 ```markdown
 ---
 title: Tesla DCF Valuation
-category: Equity Research   # colors/groups the bubble on the graph
-date: 2026-03               # YYYY-MM → x-axis position
-summary: One-line summary shown on the card and graph tooltip.
-metric: 88                  # 0–100 → y-axis position and bubble size
+category: Equity Research   # colors/groups the project card
+date: 2026-03               # YYYY-MM, used for sorting and display
+summary: One-line summary shown on the card.
 tags: [DCF, WACC]
+chart:                      # optional — the project's own chart on its page
+  type: bar                 # bar | line | area | pie
+  title: Implied value per share by method (€)
+  data:
+    - { label: DCF, value: 48.2 }
+    - { label: Comps, value: 44.5 }
+    - { label: Market price, value: 39.0 }
 ---
 
 Full write-up in Markdown here. Headings, tables, lists, and images all work:
@@ -38,8 +44,10 @@ Full write-up in Markdown here. Headings, tables, lists, and images all work:
 ```
 
 Save the file — that's it. The site auto-discovers every `.md` file in that folder:
-it appears as a bubble on the graph, gets its own page at `/projects/tesla-dcf`,
-and is added to `sitemap.xml` on the next build. The filename becomes the URL slug.
+it appears as a card in the Projects section, gets its own page at `/projects/tesla-dcf`
+(with its chart rendered from the `chart:` data), and is added to `sitemap.xml` on the
+next build. The filename becomes the URL slug. The `chart:` block is optional — leave it
+out and the page simply shows the write-up.
 
 To remove a project, delete its file.
 
@@ -58,25 +66,22 @@ npm run preview # serve the production build locally
 
 ## One-time GitHub Pages setup
 
-1. **Create the repo.** For the clean URL `https://<username>.github.io`, the repo must
-   be named exactly `<username>.github.io` (a *user site*). Vite's `base` is already
-   `'/'` for this case.
-   - *Alternative — project repo* (URL `https://<username>.github.io/<repo>/`): edit
+1. **Create the repo.** GitHub account: **Quant-Krishna**. For the clean URL
+   `https://quant-krishna.github.io`, the repo must be named exactly
+   **`Quant-Krishna.github.io`** (a *user site*). Vite's `base` is already `'/'` for
+   this case.
+   - *Alternative — project repo* (URL `https://quant-krishna.github.io/<repo>/`): edit
      `vite.config.js` and switch to the commented `base: '/<repo-name>/'` line.
 
-2. **Set the site URL** (used for sitemap, robots.txt, and social previews):
-   - `package.json` → `"homepage": "https://<username>.github.io"`
-   - `index.html` → replace the two `YOUR-USERNAME` occurrences in the Open Graph /
-     Twitter meta tags.
+2. **Site URL** (used for sitemap, robots.txt, and social previews) is already set to
+   `https://quant-krishna.github.io` in `package.json` (`homepage`) and in the Open
+   Graph / Twitter meta tags in `index.html`. If the username ever changes, update it
+   in those two files.
 
-3. **Push the code:**
+3. **Push the code** (the local repo and first commit already exist):
 
    ```bash
-   git init
-   git add -A
-   git commit -m "Initial portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<username>/<username>.github.io.git
+   git remote add origin https://github.com/Quant-Krishna/Quant-Krishna.github.io.git
    git push -u origin main
    ```
 
@@ -112,7 +117,7 @@ and listed in `sitemap.xml`.
 ## Google Search Console (get the site on Google)
 
 1. Go to [search.google.com/search-console](https://search.google.com/search-console)
-   and add a **URL prefix** property: `https://<username>.github.io/`.
+   and add a **URL prefix** property: `https://quant-krishna.github.io/`.
 2. Verify ownership — easiest is the **HTML tag** method: copy the `<meta name="google-site-verification" ...>`
    tag it gives you into the `<head>` of `index.html`, push, then click Verify.
 3. In the left menu open **Sitemaps**, enter `sitemap.xml`, and submit.

@@ -5,6 +5,16 @@ date: 2023-05
 summary: Behavioral analysis of brokerage customers to identify churn drivers and improve retention.
 metric: 74
 tags: [Analytics, Retention, Customer Behavior]
+chart:
+  type: area
+  title: Monthly churn rate in targeted segments (%)
+  data:
+    - { label: Jan, value: 5.8 }
+    - { label: Feb, value: 5.6 }
+    - { label: Mar, value: 5.1 }
+    - { label: Apr, value: 4.3 }
+    - { label: May, value: 3.9 }
+    - { label: Jun, value: 3.4 }
 ---
 
 ## Context

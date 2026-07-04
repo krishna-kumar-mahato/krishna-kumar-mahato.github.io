@@ -30,12 +30,26 @@ export const projects = Object.entries(projectFiles)
       summary: data.summary || '',
       metric: Number(data.metric ?? 50),
       tags: data.tags || [],
+      chart: data.chart || null,
       content,
     }
   })
   .sort((a, b) => b.date - a.date)
 
 export const categories = [...new Set(projects.map((p) => p.category))]
+
+const PALETTE = ['#d4a94e', '#3ecf8e', '#60a5fa', '#f472b6', '#c084fc', '#fb923c', '#2dd4bf']
+
+export const categoryColor = Object.fromEntries(
+  categories.map((c, i) => [c, PALETTE[i % PALETTE.length]]),
+)
+
+export { PALETTE }
+
+export function formatMonth(d) {
+  const date = d instanceof Date ? d : new Date(d)
+  return date.toLocaleDateString('en', { month: 'short', year: 'numeric' })
+}
 
 export function getProject(slug) {
   return projects.find((p) => p.slug === slug)

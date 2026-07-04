@@ -5,6 +5,14 @@ date: 2025-06
 summary: DCF and multiples valuation of Hugo Boss AG with a 12-month price target.
 metric: 92
 tags: [DCF, WACC, CAPM, Comparable Companies]
+chart:
+  type: bar
+  title: Implied value per share by method (€)
+  data:
+    - { label: DCF, value: 48.2 }
+    - { label: EV/EBITDA comps, value: 44.5 }
+    - { label: P/E comps, value: 41.8 }
+    - { label: Market price, value: 39.0 }
 ---
 
 ## Investment thesis
