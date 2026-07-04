@@ -1,0 +1,24 @@
+[
+  {
+    "degree": "Master of Arts in Financial Services Management",
+    "institution": "Hochschule Kaiserslautern",
+    "location": "Zweibrücken, Germany",
+    "start": "Oct 2025",
+    "end": "Expected 2027",
+    "details": [
+      "Focus: Quantitative Analysis, Economics, and Asset Management.",
+      "Completed coursework: Asset Management, Commercial Bank Management."
+    ]
+  },
+  {
+    "degree": "Bachelor of Commerce in Financial Markets",
+    "institution": "University of Mumbai",
+    "location": "Mumbai, India",
+    "start": "Aug 2020",
+    "end": "Jul 2023",
+    "details": [
+      "CGPA 9.62/10 (A+). Head of Finance, Entrepreneurship Cell.",
+      "Coursework: Business Valuation, Equity Research, Portfolio Management, Financial Derivatives, Corporate Finance, Risk Management, Venture Capital & Private Equity."
+    ]
+  }
+]

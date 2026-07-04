@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "name": "Financial Analysis",
+      "skills": [
+        { "name": "Financial Modelling", "level": 90 },
+        { "name": "Business Valuation", "level": 85 },
+        { "name": "Budgeting & Forecasting", "level": 88 },
+        { "name": "Variance & KPI Analysis", "level": 90 },
+        { "name": "Due Diligence & Deal Support", "level": 75 }
+      ]
+    },
+    {
+      "name": "Tools & Technical",
+      "skills": [
+        { "name": "Microsoft Excel", "level": 95 },
+        { "name": "Python", "level": 70 },
+        { "name": "Dashboards & Reporting", "level": 85 },
+        { "name": "PowerPoint", "level": 85 }
+      ]
+    },
+    {
+      "name": "Markets & Investments",
+      "skills": [
+        { "name": "Equity Research", "level": 82 },
+        { "name": "Portfolio Monitoring", "level": 80 },
+        { "name": "Derivatives & Technical Analysis", "level": 70 },
+        { "name": "Asset Management", "level": 75 }
+      ]
+    },
+    {
+      "name": "Languages",
+      "skills": [
+        { "name": "Hindi (native)", "level": 100 },
+        { "name": "English (fluent)", "level": 95 },
+        { "name": "Marathi (fluent)", "level": 92 },
+        { "name": "German (A1)", "level": 30 }
+      ]
+    }
+  ]
+}

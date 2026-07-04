@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local tooling
+.claude/
+_old-static-site/
+
+# Private documents — do NOT publish these to a public repo.
+# (The public CV copy lives at public/cv.pdf on purpose.)
+Krishna Mahato.pdf
+Krishna Mahato_Transcript.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

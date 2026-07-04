@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Class-based dark mode: <html class="dark"> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Finance palette: deep navy + gold */
+  --color-navy-950: #0b1220;
+  --color-navy-900: #101a2e;
+  --color-navy-800: #15213a;
+  --color-navy-700: #24324e;
+  --color-navy-600: #3a4c70;
+  --color-gold-300: #f0dba6;
+  --color-gold-400: #e7c87f;
+  --color-gold-500: #d4a94e;
+  --color-gold-600: #b8923f;
+  --color-gold-700: #8f7031;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  @apply font-sans antialiased bg-white text-slate-800 dark:bg-navy-950 dark:text-slate-200;
+}
+
+/* Recharts tooltip cursor */
+.recharts-scatter-symbol {
+  cursor: pointer;
+}
